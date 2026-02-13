@@ -1,0 +1,9 @@
+body{margin:0;font-family:sans-serif;background:#0f172a;color:white}
+.layout{display:flex;height:90vh}
+.sidebar{width:200px;background:#020617;padding:10px}
+.room{padding:10px;cursor:pointer}
+.room:hover{background:#1e293b}
+.chatRoom{flex:1;padding:20px;display:flex;flex-direction:column}
+.messages{flex:1;overflow:auto}
+.message{background:#1e293b;margin:8px 0;padding:10px;border-radius:10px}
+input{padding:10px;border:none;width:100%}
